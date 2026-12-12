@@ -1,6 +1,6 @@
 🛠 Learning
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,c,rust,github,vscode, " />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,c,rust,git,github,vscode,docker," />
   <br>
 </div>
 <br>
